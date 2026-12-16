@@ -36,7 +36,7 @@ Traditional reactive ("run-to-failure") and rigid calendar-based preventive main
 
 ## 5. Architecture & 6. Architecture Diagram
 
-See detailed design in [docs/architecture.md](docs/architecture.md).
+See detailed design in [architecture.md](architecture.md).
 
 ```mermaid
 flowchart LR
