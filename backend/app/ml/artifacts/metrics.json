@@ -1,0 +1,93 @@
+{
+  "model_version": "nexus-gr-v1.1.0",
+  "selected_classifier": "GradientBoostingClassifier",
+  "trained_at": "2026-12-15T14:52:48.211829+00:00",
+  "dataset": {
+    "source": "Synthetic industrial degradation simulation (5 asset types, grouped episodes)",
+    "split_strategy": "GroupShuffleSplit by asset_episode_id (80/20, leak-free)",
+    "total_samples": 7500,
+    "train_samples": 6000,
+    "test_samples": 1500,
+    "positive_failure_rate": 0.1004,
+    "limitation_note": "Metrics reflect evaluation on held-out synthetic test split and do not guarantee real-world industrial accuracy without site-specific calibration."
+  },
+  "classifier": {
+    "algorithm": "GradientBoostingClassifier",
+    "accuracy": 0.9007,
+    "precision": 0.4545,
+    "recall": 0.1379,
+    "f1_score": 0.2116,
+    "roc_auc": 0.652,
+    "confusion_matrix": [
+      [
+        1331,
+        24
+      ],
+      [
+        125,
+        20
+      ]
+    ]
+  },
+  "model_comparison": [
+    {
+      "algorithm": "RandomForestClassifier",
+      "accuracy": 0.8953,
+      "precision": 0.4118,
+      "recall": 0.1931,
+      "f1_score": 0.2629,
+      "roc_auc": 0.6341,
+      "confusion_matrix": [
+        [
+          1315,
+          40
+        ],
+        [
+          117,
+          28
+        ]
+      ]
+    },
+    {
+      "algorithm": "GradientBoostingClassifier",
+      "accuracy": 0.9007,
+      "precision": 0.4545,
+      "recall": 0.1379,
+      "f1_score": 0.2116,
+      "roc_auc": 0.652,
+      "confusion_matrix": [
+        [
+          1331,
+          24
+        ],
+        [
+          125,
+          20
+        ]
+      ]
+    }
+  ],
+  "regressor": {
+    "algorithm": "RandomForestRegressor",
+    "mae_days": 6.24,
+    "rmse_days": 7.73,
+    "r2_score": 0.9906
+  },
+  "feature_importances": {
+    "combined_stress_index": 0.2504,
+    "temp_deviation": 0.1331,
+    "power_trend": 0.0673,
+    "press_trend": 0.0668,
+    "pressure": 0.0645,
+    "vib_trend": 0.0618,
+    "temp_trend": 0.0611,
+    "power_consumption": 0.0577,
+    "runtime_hours": 0.0529,
+    "vib_deviation": 0.0496,
+    "vibration": 0.0444,
+    "temperature": 0.042,
+    "power_deviation": 0.0274,
+    "press_deviation": 0.015,
+    "asset_type_idx": 0.006
+  }
+}
