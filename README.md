@@ -255,3 +255,5 @@ Recommendations combine asset type, current sensor values, health score, failure
 - Real-time WebSocket / SSE telemetry streaming to the dashboard.
 - Online model retraining pipeline from confirmed maintenance root-cause feedback.
 - Multi-tenant organization isolation and MQTT / OPC-UA industrial gateway adapters.
+=======
+# NEXUS-Intelligent-Asset-Health-and-Predictive-Maintenance-System
